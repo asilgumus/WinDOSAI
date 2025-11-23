@@ -1,0 +1,35 @@
+name: translation_app  # Proje adını buraya yaz
+description: Basit bir çeviri uygulaması.
+
+# Uygulama versiyonu (isteğe bağlı, ama iyi bir uygulama)
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Dart SDK versiyon aralığı (Flutter 3 ile uyumlu)
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Gerekli paketler:
+  shared_preferences: ^2.2.2  # Kalıcı depolama (dil ayarları için)
+  translator: ^0.1.7       # Google Translate API'si
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0 # Linting kuralları (isteğe bağlı, ama önerilir)
+
+flutter:
+  uses-material-design: true  # Material Design'u etkinleştir
+
+  # assets:  # (Şimdilik gerek yok, resim/font eklemiyoruz)
+  #   - assets/images/
+
+  # fonts: # (Şimdilik gerek yok, özel font eklemiyoruz)
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic

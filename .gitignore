@@ -1,0 +1,30 @@
+saved_model/
+nltk_data/
+*.safetensors
+*.json
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.vs
+
+# Ignore results checkpoints (training intermediates)
+results
+
+# Ignore log directories
+logs/
+
+# Ignore model training outputs except saved_model (keep saved_model)
+results/
+!results/checkpoint-*/
+!.gitkeep
+
+# Ignore dataset and command JSON outputs if desired (optional)
+# cmd_commands.json
+# cmd_description_dataset.json
+
+# Ignore virtual environments (if any)
+venv/
+.env/
